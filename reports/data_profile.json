@@ -1,0 +1,7 @@
+{
+  "n_rows": 1956,
+  "n_spam": 1005,
+  "n_ham": 951,
+  "n_sources": 5,
+  "exact_duplicate_text_rows": 215
+}
